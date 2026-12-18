@@ -39,7 +39,7 @@
 ## TODO
 
 - [ ] Release inference code and demo.
-- [ ] Release pretrained models.
+- [ ] Release pretrained models and training code.
 
 ## Citation
 
